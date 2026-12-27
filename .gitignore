@@ -1,0 +1,18 @@
+# Secrets and local runtime state — never commit these.
+.env
+.env.*
+!.env.example
+bot-state.json
+*.state.json
+state/
+*.tmp
+
+node_modules/
+
+
+
+
+
+
+
+
